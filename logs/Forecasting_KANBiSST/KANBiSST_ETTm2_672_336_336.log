@@ -1,0 +1,186 @@
+
+
+ /home/gzx/.conda/envs/sst/lib/python3.8/site-packages/ikan
+Args in experiment:
+Namespace(activation='gelu', affine=0, batch_size=128, c_out=7, checkpoints='./checkpoints/', concat=1, d_conv=4, d_ff=128, d_layers=1, d_model=16, d_state=16, data='ETTm2', data_path='ETTm2.csv', dec_in=7, decomposition=0, des='Exp', devices='0,1,2,3', distil=True, do_predict=False, dropout=0.3, e_layers=3, embed='timeF', embed_type=4, enc_in=7, factor=1, fc_dropout=0.3, features='M', freq='h', gpu=0, head_dropout=0.0, individual=0, is_training=1, itr=1, kernel_size=25, label_len=336, learning_rate=0.0001, local_ws=7, loss='mse', loss_alpha=0.2, lradj='type3', m_layers=1, m_patch_len=48, m_stride=16, model='KANBiSST', model_id='ETTm2_672_336_336', moving_avg=25, n_heads=4, num_workers=10, output_attention=False, padding_patch='end', patch_len=16, patience=10, pct_start=0.3, pred_len=336, random_seed=2021, revin=1, root_path='/home/gzx/SST/dataset/ETT-small', seq_len=672, stride=8, subtract_last=0, target='OT', test_flop=False, train_epochs=10, use_amp=False, use_atcd=0, use_bidirectional_mamba=1, use_enhanced_router=0, use_gpu=True, use_hftd=0, use_karma_loss=0, use_multi_gpu=False)
+Use GPU: cuda:0
+>>>>>>>start training : ETTm2_672_336_336_KANBiSST_ETTm2_ftM_sl672_ll336_pl336_dm16_nh4_el3_dl1_df128_fc1_ebtimeF_dtTrue_Exp_0>>>>>>>>>>>>>>>>>>>>>>>>>>
+train 33553
+val 11185
+test 11185
+	iters: 100, epoch: 1 | loss: 0.2885601
+	speed: 0.0899s/iter; left time: 226.6808s
+	iters: 200, epoch: 1 | loss: 0.5042590
+	speed: 0.0858s/iter; left time: 207.7619s
+Epoch: 1 cost time: 22.65632939338684
+Epoch: 1, Steps: 262 | Train Loss: 0.5049768 Vali Loss: 0.2554590 Test Loss: 0.3438773
+Validation loss decreased (inf --> 0.255459).  Saving model ...
+Updating learning rate to 0.0001
+	iters: 100, epoch: 2 | loss: 0.4557194
+	speed: 0.3079s/iter; left time: 695.5108s
+	iters: 200, epoch: 2 | loss: 0.2849064
+	speed: 0.0826s/iter; left time: 178.3200s
+Epoch: 2 cost time: 21.890181064605713
+Epoch: 2, Steps: 262 | Train Loss: 0.3514305 Vali Loss: 0.2057289 Test Loss: 0.2833247
+Validation loss decreased (0.255459 --> 0.205729).  Saving model ...
+Updating learning rate to 0.0001
+	iters: 100, epoch: 3 | loss: 0.3099014
+	speed: 0.3139s/iter; left time: 626.9562s
+	iters: 200, epoch: 3 | loss: 0.2489147
+	speed: 0.0860s/iter; left time: 163.0717s
+Epoch: 3 cost time: 22.304061889648438
+Epoch: 3, Steps: 262 | Train Loss: 0.2891621 Vali Loss: 0.2038148 Test Loss: 0.2928175
+Validation loss decreased (0.205729 --> 0.203815).  Saving model ...
+Updating learning rate to 0.0001
+	iters: 100, epoch: 4 | loss: 0.2447621
+	speed: 0.3120s/iter; left time: 541.2503s
+	iters: 200, epoch: 4 | loss: 0.2572049
+	speed: 0.0830s/iter; left time: 135.7262s
+Epoch: 4 cost time: 22.075838088989258
+Epoch: 4, Steps: 262 | Train Loss: 0.2647528 Vali Loss: 0.2070918 Test Loss: 0.2977447
+EarlyStopping counter: 1 out of 10
+Updating learning rate to 9e-05
+	iters: 100, epoch: 5 | loss: 0.2366755
+	speed: 0.3109s/iter; left time: 457.9476s
+	iters: 200, epoch: 5 | loss: 0.2757617
+	speed: 0.0859s/iter; left time: 117.8723s
+Epoch: 5 cost time: 22.185758590698242
+Epoch: 5, Steps: 262 | Train Loss: 0.2487031 Vali Loss: 0.2106674 Test Loss: 0.2974123
+EarlyStopping counter: 2 out of 10
+Updating learning rate to 8.1e-05
+	iters: 100, epoch: 6 | loss: 0.2211396
+	speed: 0.3142s/iter; left time: 380.5002s
+	iters: 200, epoch: 6 | loss: 0.2465781
+	speed: 0.0863s/iter; left time: 95.9041s
+Epoch: 6 cost time: 22.235080242156982
+Epoch: 6, Steps: 262 | Train Loss: 0.2363148 Vali Loss: 0.2125223 Test Loss: 0.2981163
+EarlyStopping counter: 3 out of 10
+Updating learning rate to 7.290000000000001e-05
+	iters: 100, epoch: 7 | loss: 0.2088163
+	speed: 0.3138s/iter; left time: 297.7494s
+	iters: 200, epoch: 7 | loss: 0.2078388
+	speed: 0.0830s/iter; left time: 70.4330s
+Epoch: 7 cost time: 22.219996452331543
+Epoch: 7, Steps: 262 | Train Loss: 0.2257707 Vali Loss: 0.2173533 Test Loss: 0.3086313
+EarlyStopping counter: 4 out of 10
+Updating learning rate to 6.561e-05
+	iters: 100, epoch: 8 | loss: 0.2245364
+	speed: 0.3098s/iter; left time: 212.8122s
+	iters: 200, epoch: 8 | loss: 0.2227513
+	speed: 0.0871s/iter; left time: 51.1246s
+Epoch: 8 cost time: 22.217106580734253
+Epoch: 8, Steps: 262 | Train Loss: 0.2172580 Vali Loss: 0.2152908 Test Loss: 0.3057917
+EarlyStopping counter: 5 out of 10
+Updating learning rate to 5.904900000000001e-05
+	iters: 100, epoch: 9 | loss: 0.2110744
+	speed: 0.3114s/iter; left time: 132.3337s
+	iters: 200, epoch: 9 | loss: 0.2093411
+	speed: 0.0835s/iter; left time: 27.1219s
+Epoch: 9 cost time: 22.120357990264893
+Epoch: 9, Steps: 262 | Train Loss: 0.2092442 Vali Loss: 0.2181813 Test Loss: 0.3101869
+EarlyStopping counter: 6 out of 10
+Updating learning rate to 5.3144100000000005e-05
+	iters: 100, epoch: 10 | loss: 0.2095233
+	speed: 0.3016s/iter; left time: 49.1568s
+	iters: 200, epoch: 10 | loss: 0.2492802
+	speed: 0.0862s/iter; left time: 5.4326s
+Epoch: 10 cost time: 21.693374633789062
+Epoch: 10, Steps: 262 | Train Loss: 0.2022344 Vali Loss: 0.2167571 Test Loss: 0.3077219
+EarlyStopping counter: 7 out of 10
+Updating learning rate to 4.782969000000001e-05
+>>>>>>>testing : ETTm2_672_336_336_KANBiSST_ETTm2_ftM_sl672_ll336_pl336_dm16_nh4_el3_dl1_df128_fc1_ebtimeF_dtTrue_Exp_0<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+test 11185
+mse:0.29281753301620483, mae:0.348876029253006, rse:0.4439709782600403
+
+
+ /home/gzx/.conda/envs/sst/lib/python3.8/site-packages/ikan
+Args in experiment:
+Namespace(activation='gelu', affine=0, batch_size=128, c_out=7, checkpoints='./checkpoints/', concat=1, d_conv=4, d_ff=128, d_layers=1, d_model=16, d_state=16, data='ETTm2', data_path='ETTm2.csv', dec_in=7, decomposition=0, des='Exp', devices='0,1,2,3', distil=True, do_predict=False, dropout=0.3, e_layers=3, embed='timeF', embed_type=4, enc_in=7, factor=1, fc_dropout=0.3, features='M', freq='h', gpu=0, head_dropout=0.0, individual=0, is_training=1, itr=1, kernel_size=25, label_len=336, learning_rate=0.0001, local_ws=7, loss='mse', loss_alpha=0.2, lradj='type3', m_layers=1, m_patch_len=48, m_stride=16, model='KANBiSST', model_id='ETTm2_672_336_336', moving_avg=25, n_heads=4, num_workers=10, output_attention=False, padding_patch='end', patch_len=16, patience=10, pct_start=0.3, pred_len=336, random_seed=2021, revin=1, root_path='/home/gzx/SST/dataset/ETT-small', seq_len=672, stride=8, subtract_last=0, target='OT', test_flop=False, train_epochs=10, use_amp=False, use_atcd=0, use_bidirectional_mamba=1, use_enhanced_router=0, use_gpu=True, use_hftd=0, use_karma_loss=0, use_multi_gpu=False)
+Use GPU: cuda:0
+>>>>>>>start training : ETTm2_672_336_336_KANBiSST_ETTm2_ftM_sl672_ll336_pl336_dm16_nh4_el3_dl1_df128_fc1_ebtimeF_dtTrue_Exp_0>>>>>>>>>>>>>>>>>>>>>>>>>>
+train 33553
+val 11185
+test 11185
+	iters: 100, epoch: 1 | loss: 0.2885601
+	speed: 0.0735s/iter; left time: 185.4022s
+	iters: 200, epoch: 1 | loss: 0.5042590
+	speed: 0.0787s/iter; left time: 190.4894s
+Epoch: 1 cost time: 19.873493909835815
+Epoch: 1, Steps: 262 | Train Loss: 0.5049768 Vali Loss: 0.2554590 Test Loss: 0.3438773
+Validation loss decreased (inf --> 0.255459).  Saving model ...
+Updating learning rate to 0.0001
+	iters: 100, epoch: 2 | loss: 0.4557193
+	speed: 0.3170s/iter; left time: 716.1820s
+	iters: 200, epoch: 2 | loss: 0.2849064
+	speed: 0.0756s/iter; left time: 163.2957s
+Epoch: 2 cost time: 20.92449116706848
+Epoch: 2, Steps: 262 | Train Loss: 0.3514305 Vali Loss: 0.2057289 Test Loss: 0.2833247
+Validation loss decreased (0.255459 --> 0.205729).  Saving model ...
+Updating learning rate to 0.0001
+	iters: 100, epoch: 3 | loss: 0.3099014
+	speed: 0.3126s/iter; left time: 624.2367s
+	iters: 200, epoch: 3 | loss: 0.2489147
+	speed: 0.0775s/iter; left time: 147.0338s
+Epoch: 3 cost time: 20.615131378173828
+Epoch: 3, Steps: 262 | Train Loss: 0.2891621 Vali Loss: 0.2038148 Test Loss: 0.2928175
+Validation loss decreased (0.205729 --> 0.203815).  Saving model ...
+Updating learning rate to 0.0001
+	iters: 100, epoch: 4 | loss: 0.2447621
+	speed: 0.3179s/iter; left time: 551.5838s
+	iters: 200, epoch: 4 | loss: 0.2572049
+	speed: 0.0756s/iter; left time: 123.5312s
+Epoch: 4 cost time: 20.788116216659546
+Epoch: 4, Steps: 262 | Train Loss: 0.2647528 Vali Loss: 0.2070918 Test Loss: 0.2977447
+EarlyStopping counter: 1 out of 10
+Updating learning rate to 9e-05
+	iters: 100, epoch: 5 | loss: 0.2366755
+	speed: 0.3208s/iter; left time: 472.4719s
+	iters: 200, epoch: 5 | loss: 0.2757618
+	speed: 0.0753s/iter; left time: 103.3722s
+Epoch: 5 cost time: 20.742809534072876
+Epoch: 5, Steps: 262 | Train Loss: 0.2487031 Vali Loss: 0.2106674 Test Loss: 0.2974122
+EarlyStopping counter: 2 out of 10
+Updating learning rate to 8.1e-05
+	iters: 100, epoch: 6 | loss: 0.2211396
+	speed: 0.3150s/iter; left time: 381.4309s
+	iters: 200, epoch: 6 | loss: 0.2465781
+	speed: 0.0769s/iter; left time: 85.4690s
+Epoch: 6 cost time: 20.43641972541809
+Epoch: 6, Steps: 262 | Train Loss: 0.2363148 Vali Loss: 0.2125223 Test Loss: 0.2981163
+EarlyStopping counter: 3 out of 10
+Updating learning rate to 7.290000000000001e-05
+	iters: 100, epoch: 7 | loss: 0.2088163
+	speed: 0.3165s/iter; left time: 300.3392s
+	iters: 200, epoch: 7 | loss: 0.2078388
+	speed: 0.0762s/iter; left time: 64.6681s
+Epoch: 7 cost time: 21.01423478126526
+Epoch: 7, Steps: 262 | Train Loss: 0.2257707 Vali Loss: 0.2173533 Test Loss: 0.3086313
+EarlyStopping counter: 4 out of 10
+Updating learning rate to 6.561e-05
+	iters: 100, epoch: 8 | loss: 0.2245364
+	speed: 0.3170s/iter; left time: 217.7934s
+	iters: 200, epoch: 8 | loss: 0.2227512
+	speed: 0.0784s/iter; left time: 46.0223s
+Epoch: 8 cost time: 21.090314388275146
+Epoch: 8, Steps: 262 | Train Loss: 0.2172580 Vali Loss: 0.2152908 Test Loss: 0.3057917
+EarlyStopping counter: 5 out of 10
+Updating learning rate to 5.904900000000001e-05
+	iters: 100, epoch: 9 | loss: 0.2110744
+	speed: 0.3153s/iter; left time: 134.0046s
+	iters: 200, epoch: 9 | loss: 0.2093411
+	speed: 0.0767s/iter; left time: 24.9413s
+Epoch: 9 cost time: 20.6615149974823
+Epoch: 9, Steps: 262 | Train Loss: 0.2092442 Vali Loss: 0.2181812 Test Loss: 0.3101869
+EarlyStopping counter: 6 out of 10
+Updating learning rate to 5.3144100000000005e-05
+	iters: 100, epoch: 10 | loss: 0.2095234
+	speed: 0.3165s/iter; left time: 51.5873s
+	iters: 200, epoch: 10 | loss: 0.2492803
+	speed: 0.0769s/iter; left time: 4.8461s
+Epoch: 10 cost time: 21.090790271759033
+Epoch: 10, Steps: 262 | Train Loss: 0.2022344 Vali Loss: 0.2167569 Test Loss: 0.3077219
+EarlyStopping counter: 7 out of 10
+Updating learning rate to 4.782969000000001e-05
+>>>>>>>testing : ETTm2_672_336_336_KANBiSST_ETTm2_ftM_sl672_ll336_pl336_dm16_nh4_el3_dl1_df128_fc1_ebtimeF_dtTrue_Exp_0<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+test 11185
+mse:0.29281753301620483, mae:0.3388761878013611

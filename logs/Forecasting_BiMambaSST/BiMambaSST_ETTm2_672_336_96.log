@@ -1,0 +1,93 @@
+
+
+ /home/gzx/.conda/envs/sst/lib/python3.8/site-packages/ikan
+Args in experiment:
+Namespace(activation='gelu', affine=0, batch_size=128, c_out=7, checkpoints='./checkpoints/', concat=1, d_conv=4, d_ff=128, d_layers=1, d_model=16, d_state=16, data='ETTm2', data_path='ETTm2.csv', dec_in=7, decomposition=0, des='Exp', devices='0,1,2,3', distil=True, do_predict=False, dropout=0.3, e_layers=3, embed='timeF', embed_type=4, enc_in=7, factor=1, fc_dropout=0.3, features='M', freq='h', gpu=0, head_dropout=0.0, individual=0, is_training=1, itr=1, kernel_size=25, label_len=336, learning_rate=0.0001, local_ws=7, loss='mse', loss_alpha=0.2, lradj='type3', m_layers=1, m_patch_len=48, m_stride=16, model='BiMambaSST', model_id='ETTm2_672_336_96', moving_avg=25, n_heads=4, num_workers=10, output_attention=False, padding_patch='end', patch_len=16, patience=10, pct_start=0.3, pred_len=96, random_seed=2021, revin=1, root_path='/home/gzx/SST/dataset/ETT-small', seq_len=672, stride=8, subtract_last=0, target='OT', test_flop=False, train_epochs=10, use_amp=False, use_atcd=0, use_bidirectional_mamba=1, use_enhanced_router=0, use_gpu=True, use_hftd=0, use_karma_loss=0, use_multi_gpu=False)
+Use GPU: cuda:0
+>>>>>>>start training : ETTm2_672_336_96_BiMambaSST_ETTm2_ftM_sl672_ll336_pl96_dm16_nh4_el3_dl1_df128_fc1_ebtimeF_dtTrue_Exp_0>>>>>>>>>>>>>>>>>>>>>>>>>>
+train 33793
+val 11425
+test 11425
+	iters: 100, epoch: 1 | loss: 0.3586635
+	speed: 0.1624s/iter; left time: 412.6449s
+	iters: 200, epoch: 1 | loss: 0.2877474
+	speed: 0.1532s/iter; left time: 373.9657s
+Epoch: 1 cost time: 41.1770384311676
+Epoch: 1, Steps: 264 | Train Loss: 0.4389974 Vali Loss: 0.2263656 Test Loss: 0.2994261
+Validation loss decreased (inf --> 0.226366).  Saving model ...
+Updating learning rate to 0.0001
+	iters: 100, epoch: 2 | loss: 0.2097758
+	speed: 0.6252s/iter; left time: 1423.6114s
+	iters: 200, epoch: 2 | loss: 0.2029566
+	speed: 0.1427s/iter; left time: 310.6376s
+Epoch: 2 cost time: 36.504679441452026
+Epoch: 2, Steps: 264 | Train Loss: 0.2430624 Vali Loss: 0.1333902 Test Loss: 0.1808592
+Validation loss decreased (0.226366 --> 0.133390).  Saving model ...
+Updating learning rate to 0.0001
+	iters: 100, epoch: 3 | loss: 0.2512807
+	speed: 0.6403s/iter; left time: 1288.8404s
+	iters: 200, epoch: 3 | loss: 0.1790700
+	speed: 0.1538s/iter; left time: 294.2287s
+Epoch: 3 cost time: 41.62301588058472
+Epoch: 3, Steps: 264 | Train Loss: 0.1913516 Vali Loss: 0.1267020 Test Loss: 0.1771114
+Validation loss decreased (0.133390 --> 0.126702).  Saving model ...
+Updating learning rate to 0.0001
+	iters: 100, epoch: 4 | loss: 0.1793671
+	speed: 0.6584s/iter; left time: 1151.6171s
+	iters: 200, epoch: 4 | loss: 0.2084941
+	speed: 0.1545s/iter; left time: 254.7473s
+Epoch: 4 cost time: 41.54083275794983
+Epoch: 4, Steps: 264 | Train Loss: 0.1794089 Vali Loss: 0.1283834 Test Loss: 0.1770391
+EarlyStopping counter: 1 out of 10
+Updating learning rate to 9e-05
+	iters: 100, epoch: 5 | loss: 0.1855507
+	speed: 0.5944s/iter; left time: 882.6695s
+	iters: 200, epoch: 5 | loss: 0.1707208
+	speed: 0.1522s/iter; left time: 210.8201s
+Epoch: 5 cost time: 40.78537607192993
+Epoch: 5, Steps: 264 | Train Loss: 0.1750314 Vali Loss: 0.1259515 Test Loss: 0.1748077
+Validation loss decreased (0.126702 --> 0.125951).  Saving model ...
+Updating learning rate to 8.1e-05
+	iters: 100, epoch: 6 | loss: 0.1839209
+	speed: 0.6464s/iter; left time: 789.2077s
+	iters: 200, epoch: 6 | loss: 0.1453413
+	speed: 0.1520s/iter; left time: 170.3695s
+Epoch: 6 cost time: 41.19914698600769
+Epoch: 6, Steps: 264 | Train Loss: 0.1715569 Vali Loss: 0.1248397 Test Loss: 0.1738441
+Validation loss decreased (0.125951 --> 0.124840).  Saving model ...
+Updating learning rate to 7.290000000000001e-05
+	iters: 100, epoch: 7 | loss: 0.1639479
+	speed: 0.6246s/iter; left time: 597.7318s
+	iters: 200, epoch: 7 | loss: 0.1907695
+	speed: 0.1314s/iter; left time: 112.6001s
+Epoch: 7 cost time: 37.24672746658325
+Epoch: 7, Steps: 264 | Train Loss: 0.1687894 Vali Loss: 0.1255852 Test Loss: 0.1765395
+EarlyStopping counter: 1 out of 10
+Updating learning rate to 6.561e-05
+	iters: 100, epoch: 8 | loss: 0.1704743
+	speed: 0.6298s/iter; left time: 436.4172s
+	iters: 200, epoch: 8 | loss: 0.1338682
+	speed: 0.1475s/iter; left time: 87.4555s
+Epoch: 8 cost time: 40.01790452003479
+Epoch: 8, Steps: 264 | Train Loss: 0.1664554 Vali Loss: 0.1259535 Test Loss: 0.1808535
+EarlyStopping counter: 2 out of 10
+Updating learning rate to 5.904900000000001e-05
+	iters: 100, epoch: 9 | loss: 0.1191256
+	speed: 0.6271s/iter; left time: 269.0403s
+	iters: 200, epoch: 9 | loss: 0.1543578
+	speed: 0.1172s/iter; left time: 38.5677s
+Epoch: 9 cost time: 33.29667544364929
+Epoch: 9, Steps: 264 | Train Loss: 0.1643840 Vali Loss: 0.1246887 Test Loss: 0.1832578
+Validation loss decreased (0.124840 --> 0.124689).  Saving model ...
+Updating learning rate to 5.3144100000000005e-05
+	iters: 100, epoch: 10 | loss: 0.1702855
+	speed: 0.3315s/iter; left time: 54.6989s
+	iters: 200, epoch: 10 | loss: 0.1401080
+	speed: 0.0717s/iter; left time: 4.6610s
+Epoch: 10 cost time: 18.897437572479248
+Epoch: 10, Steps: 264 | Train Loss: 0.1620393 Vali Loss: 0.1257200 Test Loss: 0.1832644
+EarlyStopping counter: 1 out of 10
+Updating learning rate to 4.782969000000001e-05
+>>>>>>>testing : ETTm2_672_336_96_BiMambaSST_ETTm2_ftM_sl672_ll336_pl96_dm16_nh4_el3_dl1_df128_fc1_ebtimeF_dtTrue_Exp_0<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+test 11425
+mse:0.1832578182220459, mae:0.2643618583679199

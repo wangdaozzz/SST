@@ -1,0 +1,106 @@
+
+
+ /home/gzx/.conda/envs/sst/lib/python3.8/site-packages/ikan
+Args in experiment:
+Namespace(activation='gelu', affine=0, batch_size=128, c_out=7, checkpoints='./checkpoints/', concat=1, d_conv=4, d_ff=128, d_layers=1, d_model=16, d_state=16, data='ETTh2', data_path='ETTh2.csv', dec_in=7, decomposition=0, des='Exp', devices='0,1,2,3', distil=True, do_predict=False, dropout=0.3, e_layers=3, embed='timeF', embed_type=4, enc_in=7, factor=1, fc_dropout=0.3, features='M', freq='h', gpu=0, head_dropout=0.0, individual=0, is_training=1, itr=1, kernel_size=25, label_len=336, learning_rate=0.0001, local_ws=7, loss='mse', loss_alpha=0.2, lradj='type3', m_layers=1, m_patch_len=48, m_stride=16, model='KANBiSST', model_id='ETTh2_672_336_720', moving_avg=25, n_heads=4, num_workers=10, output_attention=False, padding_patch='end', patch_len=16, patience=10, pct_start=0.3, pred_len=720, random_seed=2021, revin=1, root_path='/home/gzx/SST/dataset/ETT-small', seq_len=672, stride=8, subtract_last=0, target='OT', test_flop=False, train_epochs=10, use_amp=False, use_atcd=0, use_bidirectional_mamba=1, use_enhanced_router=0, use_gpu=True, use_hftd=0, use_karma_loss=0, use_multi_gpu=False)
+Use GPU: cuda:0
+>>>>>>>start training : ETTh2_672_336_720_KANBiSST_ETTh2_ftM_sl672_ll336_pl720_dm16_nh4_el3_dl1_df128_fc1_ebtimeF_dtTrue_Exp_0>>>>>>>>>>>>>>>>>>>>>>>>>>
+train 7249
+val 2161
+test 2161
+Epoch: 1 cost time: 7.3209779262542725
+Epoch: 1, Steps: 56 | Train Loss: 0.9267097 Vali Loss: 0.7874245 Test Loss: 0.4072421
+Validation loss decreased (inf --> 0.787425).  Saving model ...
+Updating learning rate to 0.0001
+Epoch: 2 cost time: 6.872446060180664
+Epoch: 2, Steps: 56 | Train Loss: 0.8736773 Vali Loss: 0.6466305 Test Loss: 0.4071118
+Validation loss decreased (0.787425 --> 0.646631).  Saving model ...
+Updating learning rate to 0.0001
+Epoch: 3 cost time: 6.621814489364624
+Epoch: 3, Steps: 56 | Train Loss: 0.7911087 Vali Loss: 0.6305491 Test Loss: 0.3905247
+Validation loss decreased (0.646631 --> 0.630549).  Saving model ...
+Updating learning rate to 0.0001
+Epoch: 4 cost time: 6.576518297195435
+Epoch: 4, Steps: 56 | Train Loss: 0.7582931 Vali Loss: 0.6319901 Test Loss: 0.3911859
+EarlyStopping counter: 1 out of 10
+Updating learning rate to 9e-05
+Epoch: 5 cost time: 6.680966138839722
+Epoch: 5, Steps: 56 | Train Loss: 0.7321545 Vali Loss: 0.6725196 Test Loss: 0.4006674
+EarlyStopping counter: 2 out of 10
+Updating learning rate to 8.1e-05
+Epoch: 6 cost time: 6.7976133823394775
+Epoch: 6, Steps: 56 | Train Loss: 0.7080048 Vali Loss: 0.7184335 Test Loss: 0.4195238
+EarlyStopping counter: 3 out of 10
+Updating learning rate to 7.290000000000001e-05
+Epoch: 7 cost time: 7.019257068634033
+Epoch: 7, Steps: 56 | Train Loss: 0.6881250 Vali Loss: 0.7550023 Test Loss: 0.4247685
+EarlyStopping counter: 4 out of 10
+Updating learning rate to 6.561e-05
+Epoch: 8 cost time: 6.704535961151123
+Epoch: 8, Steps: 56 | Train Loss: 0.6737784 Vali Loss: 0.7627773 Test Loss: 0.4521478
+EarlyStopping counter: 5 out of 10
+Updating learning rate to 5.904900000000001e-05
+Epoch: 9 cost time: 6.515149354934692
+Epoch: 9, Steps: 56 | Train Loss: 0.6572288 Vali Loss: 0.7901970 Test Loss: 0.4640843
+EarlyStopping counter: 6 out of 10
+Updating learning rate to 5.3144100000000005e-05
+Epoch: 10 cost time: 6.948307991027832
+Epoch: 10, Steps: 56 | Train Loss: 0.6454817 Vali Loss: 0.8036305 Test Loss: 0.4804991
+EarlyStopping counter: 7 out of 10
+Updating learning rate to 4.782969000000001e-05
+>>>>>>>testing : ETTh2_672_336_720_KANBiSST_ETTh2_ftM_sl672_ll336_pl720_dm16_nh4_el3_dl1_df128_fc1_ebtimeF_dtTrue_Exp_0<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+test 2161
+mse:0.3905247449874878, mae:0.4370385408401489, rse:0.507390022277832
+
+
+ /home/gzx/.conda/envs/sst/lib/python3.8/site-packages/ikan
+Args in experiment:
+Namespace(activation='gelu', affine=0, batch_size=128, c_out=7, checkpoints='./checkpoints/', concat=1, d_conv=4, d_ff=128, d_layers=1, d_model=16, d_state=16, data='ETTh2', data_path='ETTh2.csv', dec_in=7, decomposition=0, des='Exp', devices='0,1,2,3', distil=True, do_predict=False, dropout=0.3, e_layers=3, embed='timeF', embed_type=4, enc_in=7, factor=1, fc_dropout=0.3, features='M', freq='h', gpu=0, head_dropout=0.0, individual=0, is_training=1, itr=1, kernel_size=25, label_len=336, learning_rate=0.0001, local_ws=7, loss='mse', loss_alpha=0.2, lradj='type3', m_layers=1, m_patch_len=48, m_stride=16, model='KANBiSST', model_id='ETTh2_672_336_720', moving_avg=25, n_heads=4, num_workers=10, output_attention=False, padding_patch='end', patch_len=16, patience=10, pct_start=0.3, pred_len=720, random_seed=2021, revin=1, root_path='/home/gzx/SST/dataset/ETT-small', seq_len=672, stride=8, subtract_last=0, target='OT', test_flop=False, train_epochs=10, use_amp=False, use_atcd=0, use_bidirectional_mamba=1, use_enhanced_router=0, use_gpu=True, use_hftd=0, use_karma_loss=0, use_multi_gpu=False)
+Use GPU: cuda:0
+>>>>>>>start training : ETTh2_672_336_720_KANBiSST_ETTh2_ftM_sl672_ll336_pl720_dm16_nh4_el3_dl1_df128_fc1_ebtimeF_dtTrue_Exp_0>>>>>>>>>>>>>>>>>>>>>>>>>>
+train 7249
+val 2161
+test 2161
+Epoch: 1 cost time: 9.180490255355835
+Epoch: 1, Steps: 56 | Train Loss: 0.9267097 Vali Loss: 0.7874245 Test Loss: 0.4072421
+Validation loss decreased (inf --> 0.787425).  Saving model ...
+Updating learning rate to 0.0001
+Epoch: 2 cost time: 8.912419080734253
+Epoch: 2, Steps: 56 | Train Loss: 0.8736773 Vali Loss: 0.6466305 Test Loss: 0.4071118
+Validation loss decreased (0.787425 --> 0.646631).  Saving model ...
+Updating learning rate to 0.0001
+Epoch: 3 cost time: 9.216687440872192
+Epoch: 3, Steps: 56 | Train Loss: 0.7911087 Vali Loss: 0.6305491 Test Loss: 0.3905247
+Validation loss decreased (0.646631 --> 0.630549).  Saving model ...
+Updating learning rate to 0.0001
+Epoch: 4 cost time: 9.494269847869873
+Epoch: 4, Steps: 56 | Train Loss: 0.7582931 Vali Loss: 0.6319901 Test Loss: 0.3911859
+EarlyStopping counter: 1 out of 10
+Updating learning rate to 9e-05
+Epoch: 5 cost time: 9.358376741409302
+Epoch: 5, Steps: 56 | Train Loss: 0.7321545 Vali Loss: 0.6725196 Test Loss: 0.4006674
+EarlyStopping counter: 2 out of 10
+Updating learning rate to 8.1e-05
+Epoch: 6 cost time: 6.93886923789978
+Epoch: 6, Steps: 56 | Train Loss: 0.7080048 Vali Loss: 0.7184335 Test Loss: 0.4195238
+EarlyStopping counter: 3 out of 10
+Updating learning rate to 7.290000000000001e-05
+Epoch: 7 cost time: 6.633309602737427
+Epoch: 7, Steps: 56 | Train Loss: 0.6881250 Vali Loss: 0.7550023 Test Loss: 0.4247685
+EarlyStopping counter: 4 out of 10
+Updating learning rate to 6.561e-05
+Epoch: 8 cost time: 7.005906820297241
+Epoch: 8, Steps: 56 | Train Loss: 0.6737784 Vali Loss: 0.7627774 Test Loss: 0.4521478
+EarlyStopping counter: 5 out of 10
+Updating learning rate to 5.904900000000001e-05
+Epoch: 9 cost time: 7.293130874633789
+Epoch: 9, Steps: 56 | Train Loss: 0.6572288 Vali Loss: 0.7901970 Test Loss: 0.4640843
+EarlyStopping counter: 6 out of 10
+Updating learning rate to 5.3144100000000005e-05
+Epoch: 10 cost time: 6.992459297180176
+Epoch: 10, Steps: 56 | Train Loss: 0.6454817 Vali Loss: 0.8036305 Test Loss: 0.4804991
+EarlyStopping counter: 7 out of 10
+Updating learning rate to 4.782969000000001e-05
+>>>>>>>testing : ETTh2_672_336_720_KANBiSST_ETTh2_ftM_sl672_ll336_pl720_dm16_nh4_el3_dl1_df128_fc1_ebtimeF_dtTrue_Exp_0<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+test 2161
+mse:0.3905247449874878, mae:0.42703869938850403
